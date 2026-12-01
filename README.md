@@ -32,6 +32,6 @@ The run is a real one. A coding agent was asked to *"turn the SMS appointment re
 
 ---
 
-**Project page with the video and early results: https://gxg-cs.github.io/livedev-safety-demo/**
+**Project site (the living companies, the pipeline and the 30-second run): https://gxg-cs.github.io/livedev-safety-demo/**
 
 The benchmark and environments are not public yet. A paper is in preparation.
