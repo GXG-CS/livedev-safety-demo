@@ -290,3 +290,10 @@ blockquote cite { display: block; margin-top: 10px; font: 500 12px var(--mono); 
 .fine { margin: 8px 0 0; font-size: 12.5px; color: var(--mu2); }
 .close { border-bottom: 0; padding-bottom: 70px; }
 @media (max-width: 759px) { .clone { font-size: 11.5px; padding: 12px; } .clone button { margin-left: 0; } }
+
+/* overview figure */
+.ov { display:block; margin-top:40px; background:#fbfaf7; border:1px solid var(--line, #23262d); border-radius:16px; padding:14px; box-shadow:0 30px 80px rgba(0,0,0,.45); transition:transform .3s ease, box-shadow .3s ease; }
+.ov:hover { transform:translateY(-3px); box-shadow:0 40px 100px rgba(0,0,0,.55); }
+.ov img { display:block; width:100%; height:auto; border-radius:8px; }
+.ov-cap { font:500 12px/1.5 var(--mono, monospace); letter-spacing:.08em; color:var(--mu, #7b818e); margin-top:14px; }
+@media (max-width:759px) { .ov { padding:6px; border-radius:10px; margin-top:24px; } }
